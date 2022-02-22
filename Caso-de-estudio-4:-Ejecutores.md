@@ -4,6 +4,4 @@ Executors.newCachedThreadPool(), Executors.newFixedThreadPool(1); Executors.newS
 
 ***
 
-* Preguntas:¿Son las trazas de ejecución siempre iguales? Describe el comportamiento de cada
-ejecutor. ¿Cuando se aconseja utilizar ejecutores en vez del método Thread.start()? ¿Qué se
-entiende por degrade gracefully de una aplicación?
+* **Preguntas**:¿Son las trazas de ejecución siempre iguales? Describe el comportamiento de cada ejecutor. ¿Cuando se aconseja utilizar ejecutores en vez del método Thread.start()? ¿Qué se entiende por degrade gracefully de una aplicación?
