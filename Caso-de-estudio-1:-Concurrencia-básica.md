@@ -9,50 +9,12 @@ Realizar varias implementaciones de la práctica utilizando la interface Runnabl
 
 ***
 
-### Primer hilo - ThreadX:
+Tras ejecutar varias veces el programa, he podido observar que cada vez muestra una traza distinta pero siempre empieza mostrando el primer hilo que se lanza (ThreadX en este caso).
 
-package pg01.c01;
+El funcionamiento del planificador de hilos ...
 
-public class ThreadX implements Runnable{
+Al utilizar el método yield para el primer hilo que se lanza, cambia respecto a antes que no siempre comienza mostrando el primer hilo, sino que va variando en cada ejecución el resultado.
 
-	@Override
-	public void run() {
+Tras modificar el programa para que los hilos escriban 100000000 de caracteres, podemos observar desde VisualVM los siguientes estados:
+![visualVM](https://user-images.githubusercontent.com/94449326/155048782-09d713d9-f4f7-4529-be2e-6ccc2872bc47.png)
 
-		for(int i=0; i<100; i++) {
-			
-			/*if(i == 2) {
-				Thread.yield();
-			}*/
-			
-			System.out.print("x ");
-			
-		}
-		System.out.println();
-		
-	}
-
-}
-
-
-## Main:
-
-package pg01.c01;
-
-class caso1 {
-
-	public static void main(String[] args) {
-		
-		Thread hilo_x = new Thread(new ThreadX());
-		Thread hilo_o = new Thread(new ThreadO());
-		Thread hilo__ = new Thread(new Thread_());
-		
-		//Ejecucion no determinista
-		hilo_x.start();
-		hilo_o.start();
-		hilo__.start();
-		
-		//Ejecucion determinista: .run()
-		
-	}
-
-}
