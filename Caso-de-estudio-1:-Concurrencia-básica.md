@@ -9,9 +9,9 @@ Realizar varias implementaciones de la práctica utilizando la interface Runnabl
 
 ***
 
-ThreadX
+Primer hilo - ThreadX
 
-`package pg01.c01;
+package pg01.c01;
 
 public class ThreadX implements Runnable{
 
@@ -32,4 +32,3 @@ public class ThreadX implements Runnable{
 	}
 
 }
-`
