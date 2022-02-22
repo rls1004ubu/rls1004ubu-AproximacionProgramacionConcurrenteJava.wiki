@@ -16,5 +16,6 @@ El funcionamiento del planificador de hilos ...
 Al utilizar el método yield para el primer hilo que se lanza, cambia respecto a antes que no siempre comienza mostrando el primer hilo, sino que va variando en cada ejecución el resultado.
 
 Tras modificar el programa para que los hilos escriban 100000000 de caracteres, podemos observar desde VisualVM los siguientes estados:
+
 ![visualVM](https://user-images.githubusercontent.com/94449326/155048782-09d713d9-f4f7-4529-be2e-6ccc2872bc47.png)
 
