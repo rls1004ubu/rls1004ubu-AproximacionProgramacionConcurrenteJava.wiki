@@ -4,5 +4,5 @@ Realizar varias implementaciones de la práctica utilizando la interface Runnabl
 
 ***
 
-* Preguntas: Ejecuta el programa varias veces y analiza el resultado de cada ejecución. ¿Son las trazas de ejecución siempre iguales? Describe el funcionamiento del planificador de hilos. El método yield de la clase Thread se encarga de dejar paso a otro hilo para que se ejecute, ¿ha cambiado algo en la ejecución?
+* **Preguntas**: Ejecuta el programa varias veces y analiza el resultado de cada ejecución. ¿Son las trazas de ejecución siempre iguales? Describe el funcionamiento del planificador de hilos. El método yield de la clase Thread se encarga de dejar paso a otro hilo para que se ejecute, ¿ha cambiado algo en la ejecución?
 * Si quieres ver los estados por los que pasan los hilos en el monitor VisualVM modifica el comportamiento para que los hilos escriban 1000000 de caracteres.
