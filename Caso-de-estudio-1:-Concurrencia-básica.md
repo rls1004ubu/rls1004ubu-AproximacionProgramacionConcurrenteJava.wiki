@@ -11,24 +11,24 @@ Realizar varias implementaciones de la práctica utilizando la interface Runnabl
 
 Primer hilo - ThreadX
 
-`package pg01.c01;`
+package pg01.c01;
 
-`public class ThreadX implements Runnable{`
+public class ThreadX implements Runnable{
 
-	`@Override`
-	`public void run() {`
+	@Override
+	public void run() {
 
-		`for(int i=0; i<100; i++) {`
+		for(int i=0; i<100; i++) {
 			
-			`/*if(i == 2) {`
-				`Thread.yield();`
-			`}*/`
+			/*if(i == 2) {
+				Thread.yield();
+			}*/
 			
-			`System.out.print("x ");`
+			System.out.print("x ");
 			
-		`}`
-		`System.out.println();`
+		}
+		System.out.println();
 		
-	`}`
+	}
 
-`}`
+}
