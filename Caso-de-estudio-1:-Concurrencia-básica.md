@@ -13,7 +13,7 @@ Tras ejecutar varias veces el programa, he podido observar que cada vez muestra 
 
 El funcionamiento del planificador de hilos ...
 
-Al utilizar el método yield para el primer hilo que se lanza, cambia respecto a antes que no siempre comienza mostrando el primer hilo, sino que va variando en cada ejecución el resultado.
+Al utilizar el método yield `Thread.yield();` para el primer hilo que se lanza, cambia respecto a antes que no siempre comienza mostrando el primer hilo, sino que va variando en cada ejecución el resultado.
 
 Tras modificar el programa para que los hilos escriban 100000000 de caracteres, podemos observar desde VisualVM los siguientes estados:
 
