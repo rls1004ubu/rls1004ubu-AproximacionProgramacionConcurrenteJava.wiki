@@ -9,7 +9,7 @@ Realizar varias implementaciones de la práctica utilizando la interface Runnabl
 
 ***
 
-Primer hilo - ThreadX
+## Primer hilo - ThreadX:
 
 package pg01.c01;
 
@@ -32,3 +32,27 @@ public class ThreadX implements Runnable{
 	}
 
 }
+
+
+## Main:
+
+`package pg01.c01;`
+
+`class caso1 {`
+
+	`public static void main(String[] args) {`
+		
+		`Thread hilo_x = new Thread(new ThreadX());`
+		`Thread hilo_o = new Thread(new ThreadO());`
+		`Thread hilo__ = new Thread(new Thread_());`
+		
+		`//Ejecucion no determinista`
+		`hilo_x.start();`
+		`hilo_o.start();`
+		`hilo__.start();`
+		
+		`//Ejecucion determinista: .run()`
+		
+	`}`
+
+`}`
