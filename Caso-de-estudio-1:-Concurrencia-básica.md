@@ -9,7 +9,7 @@ Realizar varias implementaciones de la práctica utilizando la interface Runnabl
 
 ***
 
-## Primer hilo - ThreadX:
+### Primer hilo - ThreadX:
 
 package pg01.c01;
 
