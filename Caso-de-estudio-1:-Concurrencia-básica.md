@@ -9,11 +9,9 @@ Realizar varias implementaciones de la práctica utilizando la interface Runnabl
 
 ***
 
-Tras ejecutar varias veces el programa, he podido observar que cada vez muestra una traza distinta pero siempre empieza mostrando el primer hilo que se lanza (ThreadX en este caso).
+Tras ejecutar varias veces el programa, se puede observar que cada vez muestra una traza distinta.
 
-El funcionamiento del planificador de hilos ...
-
-Al utilizar el método yield `Thread.yield();` para el primer hilo que se lanza, cambia respecto a antes que no siempre comienza mostrando el primer hilo, sino que va variando en cada ejecución el resultado.
+Al utilizar el método yield `Thread.yield();` para el primer hilo que se lanza `if(i == 2) Thread.yield();`, cambia respecto a antes que siempre comienza mostrando los dos primeros caracteres del primer hilo.
 
 Tras modificar el programa para que los hilos escriban 100000000 de caracteres, podemos observar desde VisualVM los siguientes estados:
 
