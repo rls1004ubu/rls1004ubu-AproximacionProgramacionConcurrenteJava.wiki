@@ -6,3 +6,9 @@ Modifica el código del caso de estudio 1, en un paquete llamado pg01.c02, tal q
 
 ***
 
+Si tienen el mismo tiempo de espera, se encontraran todos en estado sleeping.
+Si el tiempo de espera es distinto, solo se ejecutará uno de los hilos.
+
+Lo podemos observar en la siguiente imagen.
+
+![image](https://user-images.githubusercontent.com/94449326/156064459-9e3eea77-d944-4f3e-9d6b-e9c3fc8afeb7.png)
