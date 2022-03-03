@@ -11,4 +11,4 @@ Si no tienen el mismo tiempo de espera, muestran los caracteres antes los hilos 
 
 Lo podemos observar en la siguiente imagen.
 
-![image](https://user-images.githubusercontent.com/94449326/156655102-537063fb-04a6-4cae-90c7-91f729ed2470.png)
+![image](https://user-images.githubusercontent.com/94449326/156655233-c1472eb7-c1aa-4dc5-9fae-fddfe787e90d.png)
