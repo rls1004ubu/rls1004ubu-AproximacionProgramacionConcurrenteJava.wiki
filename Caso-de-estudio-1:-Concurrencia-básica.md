@@ -11,7 +11,7 @@ Realizar varias implementaciones de la práctica utilizando la interface Runnabl
 
 Tras ejecutar varias veces el programa, se puede observar que cada vez muestra una traza distinta.
 
-Al utilizar el método yield `Thread.yield();` para el primer hilo que se lanza `if(i == 2) Thread.yield();`, cambia respecto a antes que siempre comienza mostrando los dos primeros caracteres del primer hilo.
+Al utilizar el método yield `Thread.yield();` para el primer hilo que se lanza `if(i == 2) Thread.yield();`, cambia respecto a antes que comienza mostrando los dos primeros caracteres del primer hilo y después se pone es estado de espera, para que pueda ejecutar otro hilo.
 
 Tras modificar el programa para que los hilos escriban 100000000 de caracteres, podemos observar desde VisualVM los siguientes estados:
 
