@@ -6,9 +6,9 @@ Modifica el código del caso de estudio 1, en un paquete llamado pg01.c02, tal q
 
 ***
 
-Si tienen el mismo tiempo de espera, se encontraran todos en estado sleeping.
-Si el tiempo de espera es distinto, solo se ejecutará uno de los hilos.
+Si los hilos tienen el mismo tiempo de espera, estos muestran los caracteres uno por uno hasta finalizar.
+Si no tienen el mismo tiempo de espera, muestran los caracteres antes los hilos con menor tiempo de espera.
 
 Lo podemos observar en la siguiente imagen.
 
-![image](https://user-images.githubusercontent.com/94449326/156064459-9e3eea77-d944-4f3e-9d6b-e9c3fc8afeb7.png)
+![image](https://user-images.githubusercontent.com/94449326/156655102-537063fb-04a6-4cae-90c7-91f729ed2470.png)
