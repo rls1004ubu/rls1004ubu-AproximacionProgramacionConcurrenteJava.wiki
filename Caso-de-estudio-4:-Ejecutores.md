@@ -13,12 +13,9 @@ Executors.newCachedThreadPool(), Executors.newFixedThreadPool(1); Executors.newS
 No, las trazas de ejecución no son siempre iguales, van variando en cada ejecución.
 
 Comportamiento de cada ejecutor:
-* `Executors.newCachedThreadPool();` -> Ejecuta todos los hilos y muestra los caracteres de manera aleatoria.
-* `Executors.newFixedThreadPool(1);` -> Solo ejecuta el primer hilo que lanza el programa.
-* `Executors.newSingleThreadExecutor();` -> Este ejecutor, al igual que el anterior, solo ejecuta el primer hilo que se lanza.
-* `Executors.newFixedThreadPool(2);` -> Solo ejecuta los dos primeros hilos que lanza el programa.
-* `Executors.newFixedThreadPool(3);` -> Ejecuta los tres hilos que existen.
-
+* `Executors.newCachedThreadPool();` -> Genera un pool un número base de threads. Este número se incrementa si la carga de trabajo del thread crece.
+* `Executors.newFixedThreadPool(int n Threads);` -> Genera un pool de threads con un número de elementos constantes. Si alguno de ellos muere es sustituido por otro
+* `Executors.newSingleThreadExecutor();` -> Crea un único thread que ejecuta secuencialmente las tareas que se le encominedan. Si el thread muere es sustituido por otro.
 Se aconseja usar ejecutores antes del método `Thread.start()` cuando se quiere utilizar un número exacto de hilos.
 
 El término (degrade gracefully) para una aplicación, se refiere a que si la aplicación se queda sin recursos, la aplicación no se bloquea, sino que sigue sirviendo a tantos usuarios como pueda con sus recursos disponibles.
