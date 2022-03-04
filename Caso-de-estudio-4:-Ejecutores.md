@@ -18,3 +18,7 @@ Comportamiento de cada ejecutor:
 * `Executors.newSingleThreadExecutor();` -> Este ejecutor, al igual que el anterior, solo ejecuta el primer hilo que se lanza.
 * `Executors.newFixedThreadPool(2);` -> Solo ejecuta los dos primeros hilos que lanza el programa.
 * `Executors.newFixedThreadPool(3);` -> Ejecuta los tres hilos que existen.
+
+Se aconseja usar ejecutores antes del método `Thread.start()` cuando se quiere utilizar un número exacto de hilos.
+
+El término (degrade gracefully) para una aplicación, se refiere a que si la aplicación se queda sin recursos, la aplicación no se bloquea, sino que sigue sirviendo a tantos usuarios como pueda con sus recursos disponibles.
