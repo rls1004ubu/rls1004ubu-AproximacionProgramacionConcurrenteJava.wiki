@@ -16,6 +16,7 @@ Comportamiento de cada ejecutor:
 * `Executors.newCachedThreadPool();` -> Genera un pool un número base de threads. Este número se incrementa si la carga de trabajo del thread crece.
 * `Executors.newFixedThreadPool(int n Threads);` -> Genera un pool de threads con un número de elementos constantes. Si alguno de ellos muere es sustituido por otro
 * `Executors.newSingleThreadExecutor();` -> Crea un único thread que ejecuta secuencialmente las tareas que se le encominedan. Si el thread muere es sustituido por otro.
+
 Se aconseja usar ejecutores antes del método `Thread.start()` cuando se quiere utilizar un número exacto de hilos.
 
 El término (degrade gracefully) para una aplicación, se refiere a que si la aplicación se queda sin recursos, la aplicación no se bloquea, sino que sigue sirviendo a tantos usuarios como pueda con sus recursos disponibles.
